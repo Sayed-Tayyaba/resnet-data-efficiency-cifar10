@@ -1,0 +1,4 @@
+Training Examples,Accuracy,Macro F1 Score,Classifier Training Time (seconds)
+250,0.207,0.18636079394645433,0.1984
+1000,0.5,0.48464320515714043,0.3768
+3000,0.72,0.7164602208754403,0.2898

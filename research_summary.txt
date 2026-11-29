@@ -1,0 +1,42 @@
+
+RESNET-18 DATA-EFFICIENCY STUDY
+================================
+
+Dataset: CIFAR-10
+Model: Pretrained ResNet-18
+Method: Frozen feature extraction and linear classifier
+Device: cpu
+Training sizes: 250, 1000, 3000
+Testing images: 1000
+Epochs: 1
+Batch size: 64
+Random seed: 42
+Image resolution: 96 x 96
+
+Accuracy with 250 images:
+20.70%
+
+Accuracy with 3000 images:
+72.00%
+
+Accuracy difference:
+51.30 percentage points
+
+Macro F1 with 3000 images:
+71.65%
+
+Total feature extraction time:
+69.54 seconds
+
+Misclassified images:
+280
+
+Limitations:
+- Single random seed
+- Single training epoch
+- Frozen pretrained backbone
+- Reduced image resolution
+- Reduced test dataset
+- Different numbers of optimization steps
+- Classifier training times exclude feature extraction
+- Feature extraction is shared across experiments
